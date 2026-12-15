@@ -9,3 +9,4 @@
 - Ultimate-Video-Editing-Skills: bộ skill edit cho AI code editor.
 - awesome-ai-shorts: danh sách công cụ video ngắn.
 Ưu tiên cho Page Hyundai: FFmpeg + faster-whisper + auto-editor + PySceneDetect.
+- remotion-ui, Repo2Reels, agent-video-editor, awesome-ai-video-for-creators, awesome-tiktok-tools: tham khảo template/hook/caption. Bộ Lexus/Lexington car dealer templates là trả phí, không cài khi chưa mua.
