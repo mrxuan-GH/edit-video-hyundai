@@ -6,3 +6,4 @@
 - Grand i10: 360-455 triệu, ưu đãi tới 50 triệu
 - Tucson: ưu đãi tới 79 triệu; Palisade: tới 68 triệu; Venue: tới 28 triệu
 - Luôn kèm dòng nhỏ: "Ưu đãi tới... Áp dụng đến hết 31/12/2026 - Liên hệ đại lý để biết chi tiết"
+- LƯU Ý 15/12/2026: Ảnh Palisade Hybrid mẫu mới KHÔNG có khuyến mãi giá, không chèn ưu đãi 68 triệu cho Palisade Hybrid.
