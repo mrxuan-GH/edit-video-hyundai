@@ -7,3 +7,11 @@
 - Xử lý footage: xem hết, liệt kê cảnh đẹp nhất; cắt rung/tối/lan man/chờ; sắp xếp theo cấu trúc; text/phụ đề/nhạc/chuyển cảnh 0.3-0.5s.
 - Trả về: bản chính + bản rút gọn 15s + caption + 3 hook test.
 - Xuân gửi video + Form thì edit đúng Form, không tự sáng tạo ngoài form.
+
+## Bộ công cụ đã cài/sử dụng
+- FFmpeg: cắt/ghép/crop 9:16/phụ đề/nhạc/lồng tiếng.
+- faster-whisper: phụ đề tự động theo từ, sửa lại theo kịch bản/Form trước khi chèn.
+- auto-editor: cắt đoạn im lặng/chờ.
+- 10 Form pro ô tô trong form-pro/ + thư viện Hook.
+- Tham khảo: Ultimate-Video-Editing-Skills, agent-video-editor, Remotion/remotion-ui (lưu ý giấy phép), Repo2Reels, ShortGPT.
+- Cập nhật tự động mỗi thứ Tư: tìm cách edit pro mới, chỉ cài miễn phí/mã nguồn mở an toàn, lưu repo này.
