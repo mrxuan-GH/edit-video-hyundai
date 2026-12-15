@@ -15,3 +15,4 @@
 - 10 Form pro ô tô trong form-pro/ + thư viện Hook.
 - Tham khảo: Ultimate-Video-Editing-Skills, agent-video-editor, Remotion/remotion-ui (lưu ý giấy phép), Repo2Reels, ShortGPT.
 - Cập nhật tự động mỗi thứ Tư: tìm cách edit pro mới, chỉ cài miễn phí/mã nguồn mở an toàn, lưu repo này.
+- Video edit xong lưu Google Drive thư mục "Video Hyundai - Edit" (ID 1PeZx4TRFpp4RLPeggDo0ZdLawJR48Nzn), đặt tên YYYY-MM-DD_TenXe_MucDich.mp4, mở quyền anyone reader để tài khoản khác xem/tải bằng link.
