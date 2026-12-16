@@ -24,12 +24,12 @@ CARS = {
    cta='Comment "ACCENT"', disc='Giá sau giảm, chưa gồm lăn bánh - Liên hệ đại lý',
    subs=[(0.3,3.5,'Anh chị ơi, Accent AT tiêu chuẩn trắng'),(3.5,9.5,'Tháng 12 ưu đãi tới 59 triệu'),
          (9.5,12.6,'Giá sau giảm 430,4 triệu'),(12.6,15.1,'Inbox em báo giá lăn bánh theo tỉnh')]),
- 'stargazer': dict(src='IMG_3301.MOV', voice='voice-stargazer-cao-cap-do.mp3',
+ 'stargazer': dict(src='IMG_3301.MOV', voice='voice-stargazer-cao-cap-do-58.mp3',
    out='2026-12-16_Stargazer-CaoCap-Do_ProEdit.mp4',
-   cuts=[1, 15, 28, 40, 1], title='STARGAZER CAO CẤP ĐỎ', hook='ƯU ĐÃI TỚI 138 TRIỆU',
-   price=['Ưu đãi tới: 138 triệu', '7 chỗ rộng rãi cho gia đình'],
+   cuts=[1, 15, 28, 40, 1], title='STARGAZER CAO CẤP ĐỎ', hook='ƯU ĐÃI LÊN TỚI 58 TRIỆU',
+   price=['Ưu đãi lên tới: 58 triệu', '7 chỗ rộng rãi cho gia đình'],
    cta='Comment "STARGAZER"', disc='Ưu đãi tới, theo phiên bản - Liên hệ đại lý',
-   subs=[(0.3,5.7,'Anh chị ơi, Stargazer cao cấp đỏ'),(5.7,8.7,'Tháng 12 ưu đãi tới 138 triệu'),
+   subs=[(0.3,5.7,'Anh chị ơi, Stargazer cao cấp đỏ'),(5.7,8.7,'Tháng 12 ưu đãi lên tới 58 triệu'),
          (8.7,11.3,'7 chỗ rộng rãi cho gia đình'),(11.3,13.5,'Inbox em báo giá lăn bánh theo tỉnh')]),
 }
 
@@ -45,14 +45,11 @@ def dt(text, size, color, y, t0, t1, box='black@0.5', pop=False):
 def render(c):
     fc = []
     for i, st in enumerate(c['cuts']):
-        zoom = "min(1+0.0016*on,1.16)" if i == 0 else "min(1+0.0009*on,1.09)"  # punch Hook / Ken Burns
-        fc.append(f"[0:v]trim={st}:{st+SEG},setpts=PTS-STARTPTS,fps=30,split=2[bg{i}][fg{i}]")
-        fc.append(f"[bg{i}]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
-                  f"gblur=sigma=42,eq=brightness=-0.16:saturation=1.05[b{i}]")
-        fc.append(f"[fg{i}]scale=2160:1215,zoompan=z='{zoom}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-                  f":d=1:s=1080x608:fps=30,eq=saturation=1.13:contrast=1.05:brightness=0.01,"
-                  f"unsharp=5:5:0.6[f{i}]")
-        fc.append(f"[b{i}][f{i}]overlay=0:560,setsar=1[s{i}]")
+        # QA FRAMING (16/12/2026): file goc coded 1920x1080 + rotation -90 = display doc 1080x1920.
+        # FFmpeg autorotate khi decode; chi scale thang 1080:1920 full khung.
+        # CAM: scale ngang 2160:1215/1080x608, overlay dai ngang, crop mat xe, keo gian, letterbox.
+        fc.append(f"[0:v]trim={st}:{st+SEG},setpts=PTS-STARTPTS,fps=30,scale=1080:1920,"
+                  f"eq=saturation=1.13:contrast=1.05:brightness=0.01,unsharp=5:5:0.6,setsar=1[s{i}]")
     # xfade chain
     prev, off = 's0', SEG - XF
     for i in range(1, 5):

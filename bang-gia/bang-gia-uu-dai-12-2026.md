@@ -8,3 +8,5 @@
 - Luôn kèm dòng nhỏ: "Ưu đãi tới... Áp dụng đến hết 31/12/2026 - Liên hệ đại lý để biết chi tiết"
 - LƯU Ý 15/12/2026: Ảnh Palisade Hybrid mẫu mới KHÔNG có khuyến mãi giá, không chèn ưu đãi 68 triệu cho Palisade Hybrid.
 - Giá Palisade Hybrid (TL H, Xuân gửi 15/12/2026): Prestige 1 cầu 1.499.000.000; Calligraphy 2 cầu 1.699.000.000. Mẫu mới, không khuyến mãi giá.
+
+- **SỬA 16/12/2026 (Mr.LAX): Stargazer Cao cấp ưu đãi lên tới 58 triệu, KHÔNG phải 138 triệu. Không áp 138 triệu cho bản Cao cấp.**
