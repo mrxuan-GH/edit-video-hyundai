@@ -18,7 +18,7 @@
 - [ ] Output không còn rotation metadata.
 - [ ] Trích frame mẫu ở 1s, giữa video, đoạn CTA; so với frame gốc cùng thời điểm: cùng framing, xe không bị cắt/kéo giãn, không dải ngang/letterbox.
 - [ ] Safe zone: chữ không bị UI Facebook/TikTok che, không che xe.
-- [ ] Giá/ưu đãi đúng phiên bản (ví dụ Stargazer Cao cấp: lên tới 58 triệu, không phải 138 triệu — sửa 16/12/2026), voice + chữ + caption khớp nhau.
+- [ ] Giá/ưu đãi đúng phiên bản (ví dụ Stargazer Cao cấp: lên tới 58 triệu — sửa 16/12/2026; thông tin ưu đãi cũ đã hủy, không dùng lại), voice + chữ + caption khớp nhau.
 - [ ] Tên file `YYYY-MM-DD_TenXe_MucDich.mp4`, lưu Drive “Video đã hoàn thành Edit”.
 
 ## Chuẩn tham chiếu đo trực tiếp 16/12/2026

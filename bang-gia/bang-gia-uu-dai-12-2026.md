@@ -1,5 +1,5 @@
 # Bảng giá + ưu đãi tháng 12/2026 chèn text video
-- Stargazer: 489-615 triệu, ưu đãi tới 138 triệu (xe chủ lực)
+- Stargazer Cao cấp: ưu đãi lên tới 58 triệu (xe chủ lực)
 - Creta: 599-715 triệu, ưu đãi tới 84 triệu
 - Santa Fe: 1.069-1.369 tỷ, ưu đãi tới 220 triệu
 - Accent: 439-569 triệu, ưu đãi tới 59 triệu
@@ -9,4 +9,4 @@
 - LƯU Ý 15/12/2026: Ảnh Palisade Hybrid mẫu mới KHÔNG có khuyến mãi giá, không chèn ưu đãi 68 triệu cho Palisade Hybrid.
 - Giá Palisade Hybrid (TL H, Xuân gửi 15/12/2026): Prestige 1 cầu 1.499.000.000; Calligraphy 2 cầu 1.699.000.000. Mẫu mới, không khuyến mãi giá.
 
-- **SỬA 16/12/2026 (Mr.LAX): Stargazer Cao cấp ưu đãi lên tới 58 triệu, KHÔNG phải 138 triệu. Không áp 138 triệu cho bản Cao cấp.**
+- **SỬA 16/12/2026 (Mr.LAX): Stargazer Cao cấp ưu đãi lên tới 58 triệu. Thông tin ưu đãi Stargazer cũ đã bị hủy, không dùng lại.**
